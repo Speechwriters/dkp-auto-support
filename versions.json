@@ -1,0 +1,15 @@
+{
+  "ios": {
+    "enabled": false,
+    "latest": null,
+    "minimum": null,
+    "changes": []
+  },
+  "android": {
+    "enabled": false,
+    "store": null,
+    "latest": null,
+    "minimum": null,
+    "changes": []
+  }
+}
