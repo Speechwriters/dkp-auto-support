@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#14213c;--sub:#415473;--blue:#124fcc;--bg:#f4f7fc;--line:#dce4f1;--panel:#fff;--notice:#e8f1ff}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+main{width:min(calc(100% - 32px),860px);margin:auto}
+header,footer,.brand{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between;padding:24px 0;flex-wrap:wrap;font-size:15px}
+.brand{color:inherit;text-decoration:none;font-size:21px;font-weight:720;letter-spacing:-.6px}
+.mark{width:37px;height:37px;background:#1655dc;color:white;display:grid;place-items:center;border-radius:12px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #3475ff;outline-offset:3px}
+article{background:var(--panel);border-radius:26px;padding:clamp(20px,5vw,52px);border:1px solid var(--line)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(24px,5vw,43px);line-height:1.13;letter-spacing:-.035em}
+.meta{color:var(--sub);font-size:15px;margin-top:12px}
+.lead{padding:18px 22px;background:var(--notice);border-radius:18px;margin:22px 0 18px}
+p+p{margin-top:11px}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:4px 20px;font-size:16px}
+nav a{padding:7px 0;line-height:1.35}
+nav.other{margin:18px 0 0;padding:16px 22px;background:var(--panel);border-radius:18px}
+section:target h2{color:var(--blue)}
+section p{max-width:76ch}
+section{margin-top:26px;border-top:1px solid var(--line);padding-top:23px;scroll-margin-top:12px}
+h2{font-size:clamp(20px,3vw,25px);line-height:1.24;letter-spacing:-.02em;margin-bottom:12px}
+@media(max-width:520px){header,footer{padding:17px 0}.brand{font-size:18px;gap:8px}article{padding:20px 16px;border-radius:20px}.lead{padding:15px;margin-top:17px}body{font-size:16px}}
+@media(max-width:390px){h1{font-size:clamp(19px,6.1vw,23px)}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--text:#f0f5ff;--sub:#bfd0e9;--blue:#91baff;--panel:#17243c;--bg:#0e1728;--line:#344463;--notice:#20385b}}
+@media print{header,nav,nav.other,footer{display:none}body{color:black;background:white;font:12pt/1.35 serif}main{width:auto}article{padding:0;border:0}section{border:0;padding:0;margin-top:15pt}.lead{padding:0}h1{font-size:20pt}h2,section:target h2{color:black;font-size:14pt;break-after:avoid}p{orphans:3;widows:3}a{color:black}}

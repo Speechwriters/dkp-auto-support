@@ -38,6 +38,13 @@ details:last-child:not([open]) summary{padding-bottom:3px}
 footer{font-size:14px}
 @media(max-width:700px){header{padding:18px 0}.brand{font-size:19px;gap:8px}.hero{padding:25px 22px 0;background-size:100% auto;background-position:right bottom;display:flex;flex-direction:column}.hero:after{content:"";width:calc(100% + 44px);aspect-ratio:1440/1040;align-self:center}.hero p{max-width:95%;font-size:16px}h1{font-size:34px}.panel{padding:22px 19px;border-radius:21px}h2{font-size:21px}summary{font-size:16px}footer{flex-wrap:wrap}}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--text:#f0f5ff;--sub:#bfd0e9;--blue:#91baff;--panel:#17243c;--bg:#0e1728;--line:#2c3c57}.hero p{color:#243f69}}
+#legal{scroll-margin:20px}
+#legal a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;line-height:1.35;font-size:17px;font-weight:650;text-decoration:none;overflow-wrap:anywhere}
+#legal a:hover{text-decoration:underline}
+#legal a+a{border-top:1px solid var(--line)}
+#legal a::after{content:"→";font-weight:400;font-size:21px}
+#legal a:last-child{padding-bottom:0}
+#legal p{font-size:15px;margin-bottom:5px}
 </style>
 </head>
 <body>
@@ -55,12 +62,19 @@ footer{font-size:14px}
 </section>
 <section class="panel">
 <h2>Частые вопросы</h2>
-<details><summary>Можно ли заполнить договор без передачи данных внешним сервисам?</summary><p>Да. Выключите «Подсказки» до ввода данных и заполните поля вручную. Не отправляйте фотографии на распознавание. В <a href="privacy.html#recipients">политике конфиденциальности</a> указано, кто получает данные и зачем.</p></details>
+<details><summary>Как заполнить договор без отправки данных сторон внешним сервисам?</summary><p>Выключите «Подсказки» до ввода данных и заполните поля вручную. Не отправляйте фотографии на распознавание. В <a href="privacy.html#recipients">политике конфиденциальности</a> указано, кто получает данные и зачем.</p></details>
 <details><summary>Что делать, если камера не открывается?</summary><p>Проверьте, разрешён ли доступ к камере для ДКП Авто в настройках телефона. Вернитесь в приложение и попробуйте открыть камеру ещё раз.</p></details>
 <details><summary>Почему часть полей осталась пустой?</summary><p>Текст на снимке иногда трудно прочитать. Положите документ на ровную поверхность, уберите блики и поместите его целиком в кадр. Пропущенные данные можно ввести вручную. Перед подписанием сверьте их с оригиналом.</p></details>
-<details><summary>Как сообщить об ошибке при оплате?</summary><p>Сначала проверьте историю покупок. Если оплата прошла, повторять её не нужно. Сообщите в поддержку дату, примерное время и сумму платежа. Не отправляйте реквизиты карты и коды подтверждения.</p></details>
+<details><summary>Как сообщить об ошибке при оплате?</summary><p>Проверьте статус платежа. В версии 2.0 с оплатой через ЮKassa вернитесь к договору и нажмите «Проверить оплату». Если оплата прошла, повторять её не нужно. Сообщите в поддержку дату, примерное время и сумму платежа. Не отправляйте реквизиты карты и коды подтверждения.</p></details>
 </section>
-<footer><span>Илья Поткин</span><a href="privacy.html">Политика конфиденциальности</a></footer>
+<section class="panel" id="legal">
+<h2>Правовая информация</h2>
+<p>Документы для приложения «ДКП Авто» версии 2.0. Любую страницу можно распечатать или сохранить в PDF через меню браузера.</p>
+<a href="agreement.html">Пользовательское соглашение</a>
+<a href="offer.html">Публичная оферта</a>
+<a href="privacy.html">Политика конфиденциальности</a>
+</section>
+<footer><span>ИП Поткин Илья Евгеньевич</span><a href="privacy.html">Политика конфиденциальности</a></footer>
 </main>
 </body>
 </html>
